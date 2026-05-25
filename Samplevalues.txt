@@ -1,0 +1,11 @@
+Parameter	Scenario 1: Low Risk (Stable)	Scenario 2: Medium Risk (Warning)	Scenario 3: High Risk (Emergency)
+Age	                 25	                            50                                  	75
+Gender	             Male	                        Female	                                Male
+Temperature (°C)	 36.8	                        38.2	                                39.8 (or below 36.0)
+Heart Rate (bpm)	 70	                            105	                                    135
+SpO2 (%)	         99	                            94	                                    87
+MAP (mmHg)	         92	                            75	                                    55
+WBC Count	         6,500	                        14,000	                                28,000
+Lactate (mmol/L)	 0.8	                        2.4	                                    6.2
+Diabetes	         Unchecked	                    Checked	                                Checked
+Hypertension	     Unchecked	                    Unchecked	                            Checked

@@ -1,0 +1,14 @@
+# Exclude large data files not needed for prediction
+advanced_synthetic_icu_dataset.csv
+train_model.py
+Samplevalues.txt
+MLmodel.txt
+node_modules
+dist
+.git
+
+# Exclude backend files to prevent Vercel from trying to build serverless functions
+api/
+requirements.txt
+server.py
+*.pkl
